@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Flooq Tech | Systems &amp; Infrastructure Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+        }
+        .glass-card {
+            @apply bg-white/10 dark:bg-slate-900/40 backdrop-blur-xl border border-white/20 dark:border-slate-800/50;
+            box-shadow: 0 0 20px -5px rgba(19, 91, 236, 0.1);
+        }
+        .glow-border {
+            position: relative;
+            z-index: 0;
+        }
+        .glow-border::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            background: linear-gradient(45deg, #135bec, transparent, #135bec);
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            filter: blur(10px);
+        }
+        .glow-border::after {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background: linear-gradient(45deg, rgba(19, 91, 236, 0.5), transparent, rgba(19, 91, 236, 0.5));
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .glow-border:hover::before,
+        .glow-border:hover::after {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white transition-colors duration-300 overflow-x-hidden min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary text-white p-2 rounded-lg">
+<svg class="size-6" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Clients</a>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all shadow-lg shadow-primary/20">
+                    Contact Us
+                </button>
+</nav>
+</div>
+</header>
+<main class="flex-grow">
+<section class="max-w-[1200px] mx-auto px-6 pt-20 pb-16 text-center">
+<span class="text-primary font-bold uppercase tracking-widest text-xs mb-4 block">System Development</span>
+<h1 class="text-4xl lg:text-6xl font-black text-slate-900 dark:text-white mb-6">
+                Systems &amp; Infrastructure
+            </h1>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                Engineering robust &amp; secure architectures. We build the high-performance backend systems that power industry leaders.
+            </p>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 pb-24">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<article class="group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-all duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-[16/10]">
+<img alt="Nexus Cloud Manager" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMGf9nFm8gfnmc-iWqX0MWpR05ybneCmaAkg3y0lHuV0a3luuKUu3Ay6DJHkibKANiTnKf-d9d92MWi8pA8DbhnXXkFaZ7ctfkZNteAur_F6Zky20LCeWHwcEx-xB4PEW1Ni0Ss4l2_Aw7YNwPZ4fCWitj55Q2Uh_2djXON4uLBcDJKeU3aBW504YfHplK1v4nabX5EDNefmbzyDoLnhACWbEozDqIcwjUcz-O4ih05KuHAYSx3Fe4Js6OeUv-oZ3H65u6nvgpFpc"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    View Architecture
+                                    <span class="material-symbols-outlined text-[18px]">account_tree</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Cloud Management</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">cloud_sync</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">Nexus Cloud Manager</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">AWS</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Docker</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Kubernetes</span>
+</div>
+</div>
+</div>
+</article>
+<article class="group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-all duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-[16/10]">
+<img alt="RouteMaster Logistics" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjUwxKp3ivd8NppwnmOAXLURbWyBOONS3Q9sArU_vZkP4ClsQXvV9A2VtNYNBlxafCExiuefkn_oQx0m_9gu0AWz_OBS2YSIN1hfPD_jSmbhHdt-G3RPAO44_jIitAnqTv4oSVHvuLYeFXaAgHnUruBK8xq95JhLBqyw2c5Lc9bRPlwqKGeuJ_TiNw-zmqZWjytslvc42PTCVJxEvJu5Vm8BQodoyOWUszNi-G2E_1s_G4-vHaF_ECpmU7YV8xBxILPHusyJB4M7Y"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    View Case Study
+                                    <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Enterprise Logistics</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">hub</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">RouteMaster Logistics</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">.NET Core</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Azure</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Microservices</span>
+</div>
+</div>
+</div>
+</article>
+<article class="group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-all duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-[16/10]">
+<img alt="IoT Data Hub" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAshEF4yhpHmEKWknyNaMw7NVAtG7w62W9pLa0WvKeUXpbInBTGqUQCc_jqWFivzoFl5Sf56UH8KMnWK2m31d0lN5Bth_nQ0lBCwzlKYKeR45yowPm2rPnDqL38FNwLt_8TUHBEVmpZBwx8cSxH5SxrRB64HIBJT6ilnHRKGwAUa9juNRaEgdeosDG4ftcPxXdaoMb8b2UqSrcVzmQMbot8MmStxRUUBQknPsrocT5jDYtROU7I-bf0e9z8OV95Q4RtuhVyXQxbBaI"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    View Data Flow
+                                    <span class="material-symbols-outlined text-[18px]">database</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">IoT Infrastructure</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">dns</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">IoT Data Hub</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Go</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Redis</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">MQTT</span>
+</div>
+</div>
+</div>
+</article>
+<article class="group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-all duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-[16/10]">
+<img alt="Security Gateway" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI2rPQXeo0qsL-RimNtMYIvCtKxtA24DxX6mLv-WsUNzr71Cd0wRh5ARLHz6iWtnJmINMNmbT3_7Ccm9iiVEnCsxNO5esBeBr3ckKi_BDW8hEjx-pRITvQSILmuRoHj1amLA0nEPdJcV9--mkqpAOJC9CDKrOIosFewL5Me1ej6XCzLu_fw7Wu3xPvaJgAU4VukeMUz1p5P1cfQ2mrwpDZjTW4zXvmzIzkFBu_31hniKAYjHWY8i6vycMWBTok_95RwhdqCbqLUZY"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    Security Audit
+                                    <span class="material-symbols-outlined text-[18px]">verified_user</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Fintech Backend</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">security</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">Secure Bank Gateway</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Java</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Spring Boot</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">PostgreSQL</span>
+</div>
+</div>
+</div>
+</article>
+<article class="group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-all duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-[16/10]">
+<img alt="Smart Grid" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-iiQUX1kN0gAs46p3Phz4_nCDXIewKRWN6Uv44XzXIoE8ztpVpwo1J5kmLuG3u5rEuSMyHpRmrTxLtik6waNaZpy4Ji1BflorJUIdBGnWUwEcU370F90n0dUaH6uL_MW_kkmLo98zxVA5NNpV3xjG9ul1no9p5bZIzijRHhQnZqsvuvXWlcODYJNfRZUHLmTLqF2H8VtGuG3BfTKgRXW0t1wG4CQUqAfrKu7EjASo-WeZDV84DcCbFvE6c6asuCYs2e8oE_P9H58"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    View Metrics
+                                    <span class="material-symbols-outlined text-[18px]">query_stats</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Infrastructure</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">bolt</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">Smart Grid API</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Python</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">FastAPI</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Terraform</span>
+</div>
+</div>
+</div>
+</article>
+<article class="group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-all duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-[16/10]">
+<img alt="Storage Engine" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcLEnHc8AgbNziGPKUQ61vb8QsY7t7kyn2PweanHr90NFuvz_h-uvm2qU4UoeG-TuePSwXAEaTxnuxguA4esAwb4zq8UcqLQDuh7iPCFLoGIoKSviXrK6UE3e2AXDjpgs4RkEKBuAMp8RK7jrT2UvCtfThhElqHOgVi_iS_gftPtvZkcM9TGg8Qy1njZz4-JAplLVUBXAcHD5LelwGuZLuXLpe4m1gABWSNSYFUaRPopHitm1YZkX0pvyCA7tYik-0DmcqQo_OfWs"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    Technical Docs
+                                    <span class="material-symbols-outlined text-[18px]">terminal</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Distributed Systems</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">storage</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">Nexus Storage Engine</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">C++</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Linux</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">gRPC</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 py-20">
+<div class="relative overflow-hidden rounded-[2rem] bg-slate-900 text-white p-12 lg:p-20 text-center border border-slate-800">
+<div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-96 h-96 bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="relative z-10 flex flex-col items-center">
+<h2 class="text-3xl lg:text-5xl font-black mb-6">Need a scalable architecture?</h2>
+<p class="text-slate-400 text-lg mb-10 max-w-xl mx-auto">
+                        Our systems architects are ready to help you build the backend of your dreams. Secure, resilient, and fast.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+<button class="bg-primary hover:bg-primary/90 text-white px-10 py-5 rounded-2xl text-lg font-bold transition-all shadow-xl shadow-primary/20">
+                            Start a Project
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-12">
+<div class="max-w-[1200px] mx-auto px-6 grid md:grid-cols-4 gap-12">
+<div class="col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="bg-primary text-white p-1.5 rounded-md">
+<svg class="size-5" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+</div>
+<p class="text-slate-600 dark:text-slate-400 max-w-sm mb-6">
+                    Professional system development and infrastructure agency focused on high-performance solutions.
+                </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary">language</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary">public</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Expertise</h4>
+<ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm">
+<li><a class="hover:text-primary" href="#">Cloud Infrastructure</a></li>
+<li><a class="hover:text-primary" href="#">System Security</a></li>
+<li><a class="hover:text-primary" href="#">Microservices</a></li>
+<li><a class="hover:text-primary" href="#">DevOps</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Contact</h4>
+<ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">mail</span>
+                        systems@gazatech.com
+                    </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+                        Gaza City, Tech Hub
+                    </li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-6 mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 text-center text-xs text-slate-500">
+            © 2024 Flooq Tech. All rights reserved. Engineering with passion.
+        </div>
+</footer>
+
+</body></html>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Flooq Tech | Systems Development</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "secondary": "#06b6d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+        }
+        .glass-card {
+            @apply bg-white/10 dark:bg-slate-900/60 backdrop-blur-xl border border-white/20 dark:border-slate-800/50;
+            box-shadow: 0 0 20px -5px rgba(19, 91, 236, 0.1);
+        }
+        .glow-border {
+            position: relative;
+            isolation: isolate;
+        }
+        .glow-border::before {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background: linear-gradient(45deg, transparent, rgba(19, 91, 236, 0.4), rgba(6, 182, 212, 0.4), transparent);
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .glow-border:hover::before {
+            opacity: 1;
+        }
+        .service-icon-wrapper {
+            @apply flex items-center justify-center rounded-xl bg-gradient-to-br from-slate-800 to-slate-900 border border-slate-700 shadow-lg text-white;
+        }
+        .tech-card {
+            @apply bg-slate-800/30 border border-slate-700/50 rounded-lg p-4 flex flex-col items-center gap-3 transition-all duration-300 hover:bg-slate-800/80 hover:border-secondary/30 hover:-translate-y-1;
+        }
+        .feature-item {
+            @apply flex items-start gap-3 text-slate-400 text-sm leading-relaxed;
+        }
+        .feature-bullet {
+            @apply w-1.5 h-1.5 rounded-full bg-secondary mt-1.5 shrink-0;
+        }
+        .grid-pattern {
+            background-image: radial-gradient(rgba(19, 91, 236, 0.1) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white transition-colors duration-300 overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary text-white p-2 rounded-lg">
+<svg class="size-6" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-bold text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all shadow-lg shadow-primary/20">
+                Contact Us
+            </button>
+</nav>
+</div>
+</header>
+<main>
+<section class="relative pt-24 pb-20 overflow-hidden">
+<div class="absolute inset-0 grid-pattern opacity-30"></div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[600px] bg-gradient-to-b from-primary/10 to-transparent pointer-events-none"></div>
+<div class="absolute top-40 right-[-10%] w-[600px] h-[600px] bg-secondary/10 blur-[120px] rounded-full"></div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+<div class="text-left">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest border border-primary/20 w-fit mb-8">
+<span class="flex h-2 w-2 rounded-full bg-primary"></span>
+                    Backend Engineering
+                </div>
+<h1 class="text-5xl lg:text-7xl font-black leading-[1.1] tracking-tight text-slate-900 dark:text-white mb-8">
+                    Systems <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Development</span>
+</h1>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed mb-8">
+                    We build the robust, high-performance engines that power modern digital enterprises. From complex data processing to scalable cloud architectures, our systems are engineered for 99.9% reliability.
+                </p>
+<div class="flex gap-4">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl text-base font-bold transition-all flex items-center gap-2 shadow-lg shadow-primary/20">
+                        Discuss Your Architecture
+                        <span class="material-symbols-outlined text-[20px]">terminal</span>
+</button>
+</div>
+</div>
+<div class="relative flex justify-center lg:justify-end">
+<div class="w-full max-w-[500px] aspect-square relative">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/30 to-secondary/30 rounded-full blur-3xl opacity-20"></div>
+<div class="glass-card rounded-3xl p-8 border border-white/10 relative overflow-hidden">
+<div class="flex flex-col gap-6">
+<div class="flex items-center justify-between border-b border-slate-700/50 pb-4">
+<div class="flex gap-2">
+<div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+</div>
+<span class="text-[10px] font-mono text-slate-500 uppercase tracking-widest">Server Status: Optimized</span>
+</div>
+<div class="space-y-4 font-mono text-xs">
+<div class="flex gap-3 items-center text-primary">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span>Initializing microservices cluster...</span>
+</div>
+<div class="flex gap-3 items-center text-secondary">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span>Syncing PostgreSQL read replicas [OK]</span>
+</div>
+<div class="flex gap-3 items-center text-slate-400">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span>Analyzing request load (1.2M req/sec)</span>
+</div>
+<div class="h-32 bg-slate-800/50 rounded-lg border border-slate-700 flex items-end p-4 gap-1">
+<div class="w-full bg-primary/40 h-[60%] rounded-t-sm"></div>
+<div class="w-full bg-primary/60 h-[85%] rounded-t-sm"></div>
+<div class="w-full bg-secondary/50 h-[40%] rounded-t-sm"></div>
+<div class="w-full bg-primary/50 h-[70%] rounded-t-sm"></div>
+<div class="w-full bg-secondary/40 h-[95%] rounded-t-sm"></div>
+<div class="w-full bg-primary/70 h-[50%] rounded-t-sm"></div>
+<div class="w-full bg-secondary/60 h-[80%] rounded-t-sm"></div>
+</div>
+<div class="flex justify-between items-center text-slate-500">
+<span>Latency: 42ms</span>
+<span>Uptime: 99.999%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="max-w-[1200px] mx-auto px-6 pb-32 space-y-24">
+<section class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1">
+<div class="relative rounded-[2.5rem] overflow-hidden border border-slate-800 aspect-video">
+<div class="absolute inset-0 bg-slate-900"></div>
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,_rgba(19,91,236,0.1),transparent)]"></div>
+<div class="relative h-full flex items-center justify-center p-12">
+<div class="grid grid-cols-2 gap-6 w-full">
+<div class="glass-card p-6 rounded-2xl flex flex-col gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">hub</span>
+<h4 class="font-bold">Centralized Data</h4>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col gap-3">
+<span class="material-symbols-outlined text-secondary text-3xl">insights</span>
+<h4 class="font-bold">Real-time Analytics</h4>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">shield_person</span>
+<h4 class="font-bold">RBAC Access</h4>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col gap-3">
+<span class="material-symbols-outlined text-secondary text-3xl">sync_alt</span>
+<h4 class="font-bold">Legacy Sync</h4>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2 flex flex-col">
+<div class="service-icon-wrapper w-14 h-14 mb-6">
+<span class="material-symbols-outlined text-3xl text-secondary">business_center</span>
+</div>
+<h2 class="text-3xl font-bold mb-6">Enterprise ERP/CRM</h2>
+<p class="text-slate-600 dark:text-slate-400 text-lg mb-8 leading-relaxed">
+                    Custom-built management systems tailored to your unique business workflows. We eliminate "software bloat" by building exactly what you need to optimize operations, from inventory tracking to customer relationship cycles.
+                </p>
+<div class="space-y-4 mb-8">
+<div class="feature-item"><div class="feature-bullet"></div><span>Automated workflow orchestration</span></div>
+<div class="feature-item"><div class="feature-bullet"></div><span>Multi-tenant architecture for SaaS models</span></div>
+<div class="feature-item"><div class="feature-bullet"></div><span>Advanced financial reporting &amp; reconciliation</span></div>
+</div>
+</div>
+</section>
+<section class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="flex flex-col">
+<div class="service-icon-wrapper w-14 h-14 mb-6">
+<span class="material-symbols-outlined text-3xl text-secondary">cloud_done</span>
+</div>
+<h2 class="text-3xl font-bold mb-6">Cloud Infrastructure</h2>
+<p class="text-slate-600 dark:text-slate-400 text-lg mb-8 leading-relaxed">
+                    High-availability infrastructure design. We leverage serverless computing and container orchestration to ensure your systems scale automatically with user demand while maintaining peak performance.
+                </p>
+<div class="bg-slate-800/30 rounded-2xl p-6 border border-slate-700/50 mb-8">
+<h3 class="text-sm font-bold uppercase tracking-wider text-primary mb-4">Infrastructure Capabilities</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="feature-item"><div class="feature-bullet"></div><span>Auto-scaling Groups</span></div>
+<div class="feature-item"><div class="feature-bullet"></div><span>IaC (Terraform)</span></div>
+<div class="feature-item"><div class="feature-bullet"></div><span>Load Balancing</span></div>
+<div class="feature-item"><div class="feature-bullet"></div><span>Disaster Recovery</span></div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="glass-card rounded-[2.5rem] p-8 border border-slate-800 bg-slate-900/50">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-4 text-white/80">
+<span class="material-symbols-outlined">dns</span>
+<div class="h-2 flex-1 bg-slate-700 rounded-full overflow-hidden">
+<div class="w-[85%] h-full bg-primary shadow-[0_0_10px_rgba(19,91,236,0.5)]"></div>
+</div>
+<span class="text-xs font-mono">85% CPU</span>
+</div>
+<div class="flex items-center gap-4 text-white/80">
+<span class="material-symbols-outlined">memory</span>
+<div class="h-2 flex-1 bg-slate-700 rounded-full overflow-hidden">
+<div class="w-[42%] h-full bg-secondary shadow-[0_0_10px_rgba(6,182,212,0.5)]"></div>
+</div>
+<span class="text-xs font-mono">42% RAM</span>
+</div>
+<div class="flex items-center gap-4 text-white/80">
+<span class="material-symbols-outlined">network_check</span>
+<div class="h-2 flex-1 bg-slate-700 rounded-full overflow-hidden">
+<div class="w-[68%] h-full bg-green-500 shadow-[0_0_10px_rgba(34,197,94,0.5)]"></div>
+</div>
+<span class="text-xs font-mono">1.2 Gbps</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1">
+<div class="relative p-10 glass-card rounded-[2.5rem] border border-slate-800">
+<div class="grid grid-cols-3 gap-4">
+<div class="h-20 bg-slate-800/50 rounded-lg flex items-center justify-center border border-slate-700/50 font-mono text-primary font-bold">GET</div>
+<div class="h-20 bg-slate-800/50 rounded-lg flex items-center justify-center border border-slate-700/50 font-mono text-secondary font-bold">POST</div>
+<div class="h-20 bg-slate-800/50 rounded-lg flex items-center justify-center border border-slate-700/50 font-mono text-yellow-500 font-bold">PUT</div>
+<div class="col-span-3 h-24 bg-slate-800/50 rounded-lg p-4 font-mono text-[10px] text-slate-400 overflow-hidden">
+                            { "status": "200", "message": "Success", "payload": { "id": "uuid-739", "timestamp": "1624891200" } }
+                        </div>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2 flex flex-col">
+<div class="service-icon-wrapper w-14 h-14 mb-6">
+<span class="material-symbols-outlined text-3xl text-secondary">api</span>
+</div>
+<h2 class="text-3xl font-bold mb-6">API &amp; Microservices</h2>
+<p class="text-slate-600 dark:text-slate-400 text-lg mb-8 leading-relaxed">
+                    De-coupling complex monoliths into agile, independent services. We design RESTful and GraphQL APIs that serve as the backbone for your mobile apps, web platforms, and third-party integrations.
+                </p>
+<div class="space-y-4">
+<div class="feature-item"><div class="feature-bullet"></div><span>Asynchronous message brokering (RabbitMQ/Kafka)</span></div>
+<div class="feature-item"><div class="feature-bullet"></div><span>Comprehensive OpenAPI/Swagger documentation</span></div>
+<div class="feature-item"><div class="feature-bullet"></div><span>Strict JSON-Schema validation and type safety</span></div>
+</div>
+</div>
+</section>
+<section class="pt-20">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-black mb-6">Systems Tech Stack</h2>
+<p class="text-slate-400 max-w-2xl mx-auto">
+                    We use a battle-tested stack selected for performance, security, and developer productivity.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+<div class="tech-card">
+<span class="material-symbols-outlined text-4xl text-yellow-500">terminal</span>
+<span class="text-sm font-bold text-slate-200">Python</span>
+<span class="text-[10px] text-slate-500 uppercase">Language</span>
+</div>
+<div class="tech-card">
+<span class="material-symbols-outlined text-4xl text-orange-500">cloud</span>
+<span class="text-sm font-bold text-slate-200">AWS</span>
+<span class="text-[10px] text-slate-500 uppercase">Cloud</span>
+</div>
+<div class="tech-card">
+<span class="material-symbols-outlined text-4xl text-blue-400">deployed_code</span>
+<span class="text-sm font-bold text-slate-200">Docker</span>
+<span class="text-[10px] text-slate-500 uppercase">DevOps</span>
+</div>
+<div class="tech-card">
+<span class="material-symbols-outlined text-4xl text-sky-400">database</span>
+<span class="text-sm font-bold text-slate-200">PostgreSQL</span>
+<span class="text-[10px] text-slate-500 uppercase">Storage</span>
+</div>
+<div class="tech-card">
+<span class="material-symbols-outlined text-4xl text-teal-400">api</span>
+<span class="text-sm font-bold text-slate-200">FastAPI</span>
+<span class="text-[10px] text-slate-500 uppercase">Framework</span>
+</div>
+<div class="tech-card">
+<span class="material-symbols-outlined text-4xl text-red-500">speed</span>
+<span class="text-sm font-bold text-slate-200">Redis</span>
+<span class="text-[10px] text-slate-500 uppercase">Caching</span>
+</div>
+</div>
+</section>
+</div>
+<section class="max-w-[1200px] mx-auto px-6 py-20 mb-20">
+<div class="relative overflow-hidden rounded-[2.5rem] bg-slate-900 text-white p-12 lg:p-20 text-center border border-slate-800">
+<div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-96 h-96 bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-secondary/20 blur-[120px] rounded-full"></div>
+<div class="relative z-10 flex flex-col items-center">
+<h2 class="text-4xl lg:text-5xl font-black mb-6">Scale Your Infrastructure</h2>
+<p class="text-slate-400 text-lg mb-10 max-w-xl mx-auto">
+                    Let's architect a system that grows with your business. Secure, reliable, and exceptionally fast.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+<button class="bg-primary hover:bg-primary/90 text-white px-10 py-5 rounded-2xl text-lg font-bold transition-all shadow-xl shadow-primary/20">
+                        Start Engineering
+                    </button>
+<button class="bg-white/10 hover:bg-white/20 text-white border border-white/20 backdrop-blur-sm px-10 py-5 rounded-2xl text-lg font-bold transition-all">
+                        Talk to an Architect
+                    </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-12">
+<div class="max-w-[1200px] mx-auto px-6 grid md:grid-cols-4 gap-12">
+<div class="col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="bg-primary text-white p-1.5 rounded-md">
+<svg class="size-5" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+</div>
+<p class="text-slate-600 dark:text-slate-400 max-w-sm mb-6">
+                Professional software development and design agency focused on high-performance solutions for the modern world.
+            </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary">language</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary">public</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Quick Links</h4>
+<ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm">
+<li><a class="hover:text-primary" href="#">Our Services</a></li>
+<li><a class="hover:text-primary" href="#">Case Studies</a></li>
+<li><a class="hover:text-primary" href="#">About Us</a></li>
+<li><a class="hover:text-primary" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Contact</h4>
+<ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">mail</span>
+                    hello@gazatech.com
+                </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+                    Gaza City, Tech Hub
+                </li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-6 mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 text-center text-xs text-slate-500">
+        © 2024 Flooq Tech. All rights reserved. Engineering with passion.
+    </div>
+</footer>
+
+</body></html>

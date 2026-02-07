@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Amer Daoud | Executive Profile | Flooq Tech</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+        }
+        .glass-card {
+            @apply bg-white/10 dark:bg-slate-900/40 backdrop-blur-xl border border-white/20 dark:border-slate-800/50;
+            box-shadow: 0 0 20px -5px rgba(19, 91, 236, 0.1);
+        }
+        .glow-border {
+            position: relative;
+        }
+        .glow-border::after {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background: linear-gradient(45deg, transparent, rgba(19, 91, 236, 0.3), transparent);
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .glow-border:hover::after {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white transition-colors duration-300 overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary text-white p-2 rounded-lg">
+<svg class="size-6" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Team</a>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all shadow-lg shadow-primary/20">
+                Contact Amer
+            </button>
+</nav>
+</div>
+</header>
+<main>
+<section class="max-w-[1200px] mx-auto px-6 py-16 lg:py-24">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="flex flex-col gap-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest border border-primary/20 w-fit">
+<span class="flex h-2 w-2 rounded-full bg-primary"></span>
+                    CEO &amp; Lead Architect
+                </div>
+<h1 class="text-5xl lg:text-7xl font-black leading-[1.1] tracking-tight text-slate-900 dark:text-white">
+                    Amer <br/><span class="text-primary">Daoud</span>
+</h1>
+<p class="text-xl text-slate-600 dark:text-slate-400 max-w-lg leading-relaxed">
+                    Driving technical excellence and architectural innovation. Architecting the backbones of tomorrow's digital infrastructure.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl text-base font-bold transition-all shadow-xl shadow-primary/30 flex items-center gap-2">
+                        Get in Touch
+                        <span class="material-symbols-outlined text-[20px]">mail</span>
+</button>
+<div class="flex items-center gap-4 px-4">
+<a class="w-12 h-12 flex items-center justify-center rounded-full glass-card hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">link</span>
+</a>
+<a class="w-12 h-12 flex items-center justify-center rounded-full glass-card hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-12 h-12 flex items-center justify-center rounded-full glass-card hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+</div>
+<div class="relative flex justify-center lg:justify-end">
+<div class="absolute -inset-10 bg-primary/20 blur-[100px] rounded-full opacity-40"></div>
+<div class="relative w-full max-w-md aspect-[4/5] rounded-[2.5rem] overflow-hidden border border-slate-200 dark:border-slate-800 shadow-2xl bg-slate-900 glow-border">
+<div class="w-full h-full bg-slate-200 dark:bg-slate-800" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBivVz729dlK-DvlMFu6xEQqNBweZGpbYYPFnhMuIlq6GcijKmoUj2qiCRALmWdnWamK_HdSXNmib6CGOCj1n1c2kqTXlCqcTHpEvMwb8wDu70XecZTKaFHBrJSjmXn54VeM-jM78tJVRt_RjoT6BOEiGRjOmhh90XvRoUrYO5ev3pg8WeuyARHEAXVMfJpPZZ44FX22rZrtab1RiJerjRQ5rt_zgxVZzrVASdqzwpZ51_RjuqEh1Ij9KDcnQdvbsfEo5gLObNC-yg'); background-size: cover; background-position: center;"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 py-20">
+<div class="grid lg:grid-cols-3 gap-12">
+<div class="lg:col-span-2 space-y-12">
+<div class="glass-card p-10 rounded-[2rem] glow-border">
+<h2 class="text-3xl font-bold mb-6 text-slate-900 dark:text-white">Executive Summary</h2>
+<div class="h-1 w-20 bg-primary rounded-full mb-8"></div>
+<div class="space-y-6 text-slate-600 dark:text-slate-300 leading-relaxed text-lg">
+<p>
+                            With over 15 years of experience in deep-tech engineering, Amer Daoud has established himself as a pivotal figure in the regional technology landscape. As the CEO and Lead Architect of Flooq Tech, he oversees the architectural integrity of enterprise-grade systems while steering the company's strategic growth.
+                        </p>
+<p>
+                            Amer's expertise lies at the intersection of complex distributed systems and high-performance software engineering. He has successfully led numerous high-stakes projects, transforming abstract business requirements into scalable, resilient technical realities for global clients.
+                        </p>
+</div>
+</div>
+<div class="glass-card p-10 rounded-[2rem] glow-border">
+<h2 class="text-3xl font-bold mb-6 text-slate-900 dark:text-white">Leadership Philosophy</h2>
+<div class="h-1 w-20 bg-primary rounded-full mb-8"></div>
+<blockquote class="border-l-4 border-primary pl-8 py-2">
+<p class="text-xl italic text-slate-700 dark:text-slate-200 leading-relaxed">
+                            "True leadership in technology isn't about knowing every line of code; it's about building an environment where innovation is inevitable, and where the architecture serves the human experience as much as the business objective."
+                        </p>
+</blockquote>
+<p class="mt-8 text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Amer believes in a "people-first, code-second" approach. He advocates for radial autonomy within engineering teams, fostering a culture of ownership and meticulous craftsmanship that defines every Flooq Tech output.
+                    </p>
+</div>
+<div class="glass-card p-10 rounded-[2rem] glow-border">
+<h2 class="text-3xl font-bold mb-6 text-slate-900 dark:text-white">Key Contributions</h2>
+<div class="h-1 w-20 bg-primary rounded-full mb-8"></div>
+<div class="grid sm:grid-cols-2 gap-8">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0">architecture</span>
+<div>
+<h4 class="font-bold mb-2">Architectural Blueprinting</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">Pioneered the 'Resilient-Grid' architecture now used in all Flooq Tech enterprise projects.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0">groups</span>
+<div>
+<h4 class="font-bold mb-2">Talent Incubation</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">Established the Flooq Tech Engineering Academy, training over 200 senior-level developers.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0">rocket_launch</span>
+<div>
+<h4 class="font-bold mb-2">Global Expansion</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">Led the agency's expansion into European and North American markets with a 300% growth rate.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0">security</span>
+<div>
+<h4 class="font-bold mb-2">Security Frameworks</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">Developed proprietary encryption protocols for secure governmental communications systems.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<aside class="space-y-8">
+<div class="glass-card p-8 rounded-3xl glow-border">
+<h3 class="text-xl font-bold mb-6 text-slate-900 dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">psychology</span>
+                        Technical Expertise
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Distributed Systems</span>
+<span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Scalable Architecture</span>
+<span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Cloud Infrastructure</span>
+<span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Microservices</span>
+<span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Event-Driven Design</span>
+<span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">DevOps Strategy</span>
+<span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Database Optimization</span>
+<span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">API Ecosystems</span>
+<span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">System Security</span>
+</div>
+</div>
+<div class="glass-card p-8 rounded-3xl glow-border">
+<h3 class="text-xl font-bold mb-6 text-slate-900 dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">military_tech</span>
+                        Education &amp; Honors
+                    </h3>
+<ul class="space-y-6">
+<li class="relative pl-6 before:absolute before:left-0 before:top-2 before:w-2 before:h-2 before:bg-primary before:rounded-full">
+<h5 class="font-bold text-sm">M.Sc. in Computer Science</h5>
+<p class="text-xs text-slate-500">Focus on Distributed Computing</p>
+</li>
+<li class="relative pl-6 before:absolute before:left-0 before:top-2 before:w-2 before:h-2 before:bg-primary before:rounded-full">
+<h5 class="font-bold text-sm">AWS Certified Solutions Architect</h5>
+<p class="text-xs text-slate-500">Professional Level</p>
+</li>
+<li class="relative pl-6 before:absolute before:left-0 before:top-2 before:w-2 before:h-2 before:bg-primary before:rounded-full">
+<h5 class="font-bold text-sm">Tech Leader of the Year 2022</h5>
+<p class="text-xs text-slate-500">Regional Innovation Award</p>
+</li>
+</ul>
+</div>
+<div class="p-8 rounded-3xl bg-primary text-white shadow-xl shadow-primary/30">
+<h3 class="text-xl font-bold mb-4">Work with Amer</h3>
+<p class="text-white/80 text-sm mb-6 leading-relaxed">
+                        Looking for high-level architectural consulting or enterprise system development?
+                    </p>
+<button class="w-full bg-white text-primary py-3 rounded-xl font-bold hover:bg-slate-100 transition-colors">
+                        Book a Consultation
+                    </button>
+</div>
+</aside>
+</div>
+</section>
+</main>
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-12">
+<div class="max-w-[1200px] mx-auto px-6 grid md:grid-cols-4 gap-12">
+<div class="col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="bg-primary text-white p-1.5 rounded-md">
+<svg class="size-5" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+</div>
+<p class="text-slate-600 dark:text-slate-400 max-w-sm mb-6">
+                Professional software development and design agency focused on high-performance solutions for the modern world.
+            </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary">language</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary">public</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Explore</h4>
+<ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm">
+<li><a class="hover:text-primary" href="#">Portfolio</a></li>
+<li><a class="hover:text-primary" href="#">Case Studies</a></li>
+<li><a class="hover:text-primary" href="#">Methodology</a></li>
+<li><a class="hover:text-primary" href="#">Leadership Team</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Connect</h4>
+<ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">mail</span>
+                    amer.daoud@gazatech.com
+                </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+                    Flooq Tech Hub, Headquarters
+                </li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-6 mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 text-center text-xs text-slate-500">
+        © 2024 Flooq Tech. All rights reserved. Engineering the Future.
+    </div>
+</footer>
+
+</body></html>

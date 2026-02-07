@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Flooq Tech | Our Work</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    animation: {
+                        'scroll': 'scroll 40s linear infinite',
+                    },
+                    keyframes: {
+                        scroll: {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+        }
+        .glass-card {
+            @apply bg-white/10 dark:bg-slate-900/40 backdrop-blur-xl border border-white/20 dark:border-slate-800/50;
+            box-shadow: 0 0 20px -5px rgba(19, 91, 236, 0.1);
+        }.glow-border {
+            position: relative;
+            z-index: 0;
+        }
+        .glow-border::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            background: linear-gradient(45deg, #135bec, transparent, #135bec);
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            filter: blur(10px);
+        }
+        .glow-border::after {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background: linear-gradient(45deg, rgba(19, 91, 236, 0.5), transparent, rgba(19, 91, 236, 0.5));
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .glow-border:hover::before,
+        .glow-border:hover::after {
+            opacity: 1;
+        }.filter-btn.active {
+            @apply bg-primary text-white border-primary;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white transition-colors duration-300 overflow-x-hidden min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+
+    <!-- Brand -->
+    <a href="home.html" class="flex items-center gap-3">
+      <div class="p-2 rounded-lg bg-slate-900/90 dark:bg-white/10">
+        <img alt="Flooq logo" class="w-6 h-6 object-contain" src="./Images/logo.png"/>
+      </div>
+      <h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+    </a>
+
+    <!-- Nav -->
+    <nav class="hidden md:flex items-center gap-8">
+
+      <a class="text-sm font-medium text-slate-700 dark:text-slate-200 hover:text-primary transition-colors" href="home.html">
+        Home
+      </a>
+
+      <!-- Services dropdown -->
+      <div class="relative group">
+        <button type="button" class="text-sm font-medium text-slate-700 dark:text-slate-200 hover:text-primary transition-colors flex items-center gap-1">
+          Services
+          <span class="material-symbols-outlined text-[18px]">expand_more</span>
+        </button>
+
+        <div class="absolute top-full left-0 mt-3 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200
+                    rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md shadow-xl p-2">
+          <a href="services/web.html" class="block px-4 py-2.5 rounded-xl text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Web Development</a>
+          <a href="services/mobile.html" class="block px-4 py-2.5 rounded-xl text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Mobile Apps</a>
+          <a href="services/uiux.html" class="block px-4 py-2.5 rounded-xl text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">UI/UX Design</a>
+          <a href="services/systems.html" class="block px-4 py-2.5 rounded-xl text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Systems & ERP</a>
+        </div>
+      </div>
+
+      <!-- Our Work / Portfolio dropdown -->
+      <div class="relative group">
+        <button type="button" class="text-sm font-medium text-slate-700 dark:text-slate-200 hover:text-primary transition-colors flex items-center gap-1">
+          Our Work
+          <span class="material-symbols-outlined text-[18px]">expand_more</span>
+        </button>
+
+        <div class="absolute top-full left-0 mt-3 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200
+                    rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md shadow-xl p-2">
+          <a href="portfolio/index.html" class="block px-4 py-2.5 rounded-xl text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">All Projects</a>
+          <a href="portfolio/web.html" class="block px-4 py-2.5 rounded-xl text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Web Projects</a>
+          <a href="portfolio/mobile.html" class="block px-4 py-2.5 rounded-xl text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Mobile Projects</a>
+          <a href="portfolio/systems.html" class="block px-4 py-2.5 rounded-xl text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Systems Projects</a>
+        </div>
+      </div>
+
+      <a class="text-sm font-medium text-slate-700 dark:text-slate-200 hover:text-primary transition-colors" href="about.html">
+        About
+      </a>
+
+      <!-- CTA -->
+      <button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all shadow-lg shadow-primary/20"
+              onclick="window.location.href='contact/contact.html'">
+        Contact Us
+      </button>
+
+      <!-- Theme Toggle -->
+      <button class="p-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition-all duration-300"
+              id="themeToggle" aria-label="Toggle theme">
+        <span class="material-symbols-outlined text-slate-700 dark:text-slate-300 text-[22px] block" id="themeIcon">dark_mode</span>
+      </button>
+    </nav>
+
+  </div>
+</header>
+
+<main class="flex-grow">
+<section class="max-w-[1200px] mx-auto px-6 pt-20 pb-12 text-center">
+<span class="text-primary font-bold uppercase tracking-widest text-xs mb-4 block">Portfolio</span>
+<h1 class="text-4xl lg:text-6xl font-black text-slate-900 dark:text-white mb-6">
+                Our Work
+            </h1>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                Discover how we engineer the future through innovative software solutions. From high-scale platforms to intuitive mobile experiences.
+            </p>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 mb-16">
+<div class="flex flex-wrap justify-center gap-4">
+<button class="filter-btn active px-6 py-2.5 rounded-full border border-primary bg-primary text-white font-medium text-sm transition-all hover:shadow-lg hover:shadow-primary/20">All</button>
+<button class="filter-btn px-6 py-2.5 rounded-full border border-slate-200 dark:border-slate-700 bg-transparent text-slate-600 dark:text-slate-300 font-medium text-sm hover:border-primary hover:text-primary transition-all">Mobile Apps</button>
+<button class="filter-btn px-6 py-2.5 rounded-full border border-slate-200 dark:border-slate-700 bg-transparent text-slate-600 dark:text-slate-300 font-medium text-sm hover:border-primary hover:text-primary transition-all">Web Development</button>
+<button class="filter-btn px-6 py-2.5 rounded-full border border-slate-200 dark:border-slate-700 bg-transparent text-slate-600 dark:text-slate-300 font-medium text-sm hover:border-primary hover:text-primary transition-all">Systems</button>
+</div>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 pb-24">
+<div class="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8">
+<article class="break-inside-avoid group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-transform duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-[4/5]">
+<img alt="FinTech App" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI2rPQXeo0qsL-RimNtMYIvCtKxtA24DxX6mLv-WsUNzr71Cd0wRh5ARLHz6iWtnJmINMNmbT3_7Ccm9iiVEnCsxNO5esBeBr3ckKi_BDW8hEjx-pRITvQSILmuRoHj1amLA0nEPdJcV9--mkqpAOJC9CDKrOIosFewL5Me1ej6XCzLu_fw7Wu3xPvaJgAU4VukeMUz1p5P1cfQ2mrwpDZjTW4zXvmzIzkFBu_31hniKAYjHWY8i6vycMWBTok_95RwhdqCbqLUZY"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    View Case Study
+                                    <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Mobile App</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">smartphone</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">FinTech Wallet Pro</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Flutter</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Firebase</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">iOS/Android</span>
+</div>
+</div>
+</div>
+</article>
+<article class="break-inside-avoid group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-transform duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-video">
+<img alt="E-commerce Platform" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcLEnHc8AgbNziGPKUQ61vb8QsY7t7kyn2PweanHr90NFuvz_h-uvm2qU4UoeG-TuePSwXAEaTxnuxguA4esAwb4zq8UcqLQDuh7iPCFLoGIoKSviXrK6UE3e2AXDjpgs4RkEKBuAMp8RK7jrT2UvCtfThhElqHOgVi_iS_gftPtvZkcM9TGg8Qy1njZz4-JAplLVUBXAcHD5LelwGuZLuXLpe4m1gABWSNSYFUaRPopHitm1YZkX0pvyCA7tYik-0DmcqQo_OfWs"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    View Case Study
+                                    <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Web Development</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">language</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">LuxeRetail Global</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Next.js</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Stripe</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Tailwind</span>
+</div>
+</div>
+</div>
+</article>
+<article class="break-inside-avoid group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-transform duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-[4/3]">
+<img alt="Cloud System" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMGf9nFm8gfnmc-iWqX0MWpR05ybneCmaAkg3y0lHuV0a3luuKUu3Ay6DJHkibKANiTnKf-d9d92MWi8pA8DbhnXXkFaZ7ctfkZNteAur_F6Zky20LCeWHwcEx-xB4PEW1Ni0Ss4l2_Aw7YNwPZ4fCWitj55Q2Uh_2djXON4uLBcDJKeU3aBW504YfHplK1v4nabX5EDNefmbzyDoLnhACWbEozDqIcwjUcz-O4ih05KuHAYSx3Fe4Js6OeUv-oZ3H65u6nvgpFpc"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    View Case Study
+                                    <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Systems</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">dns</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">Nexus Cloud Manager</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">React</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">AWS</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Node.js</span>
+</div>
+</div>
+</div>
+</article>
+<article class="break-inside-avoid group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-transform duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-square">
+<img alt="HealthTech" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAshEF4yhpHmEKWknyNaMw7NVAtG7w62W9pLa0WvKeUXpbInBTGqUQCc_jqWFivzoFl5Sf56UH8KMnWK2m31d0lN5Bth_nQ0lBCwzlKYKeR45yowPm2rPnDqL38FNwLt_8TUHBEVmpZBwx8cSxH5SxrRB64HIBJT6ilnHRKGwAUa9juNRaEgdeosDG4ftcPxXdaoMb8b2UqSrcVzmQMbot8MmStxRUUBQknPsrocT5jDYtROU7I-bf0e9z8OV95Q4RtuhVyXQxbBaI"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    View Case Study
+                                    <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Web App</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">monitor_heart</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">MedCore Analytics</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Vue.js</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">D3.js</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Python</span>
+</div>
+</div>
+</div>
+</article>
+<article class="break-inside-avoid group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-transform duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-[4/5]">
+<img alt="Smart Home" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-iiQUX1kN0gAs46p3Phz4_nCDXIewKRWN6Uv44XzXIoE8ztpVpwo1J5kmLuG3u5rEuSMyHpRmrTxLtik6waNaZpy4Ji1BflorJUIdBGnWUwEcU370F90n0dUaH6uL_MW_kkmLo98zxVA5NNpV3xjG9ul1no9p5bZIzijRHhQnZqsvuvXWlcODYJNfRZUHLmTLqF2H8VtGuG3BfTKgRXW0t1wG4CQUqAfrKu7EjASo-WeZDV84DcCbFvE6c6asuCYs2e8oE_P9H58"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    View Case Study
+                                    <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">IoT System</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">home_iot_device</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">HomeSense Connect</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Swift</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Kotlin</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">MQTT</span>
+</div>
+</div>
+</div>
+</article>
+<article class="break-inside-avoid group relative rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border transition-transform duration-300">
+<div class="rounded-2xl overflow-hidden bg-slate-900">
+<div class="relative overflow-hidden aspect-video">
+<img alt="Logistics" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjUwxKp3ivd8NppwnmOAXLURbWyBOONS3Q9sArU_vZkP4ClsQXvV9A2VtNYNBlxafCExiuefkn_oQx0m_9gu0AWz_OBS2YSIN1hfPD_jSmbhHdt-G3RPAO44_jIitAnqTv4oSVHvuLYeFXaAgHnUruBK8xq95JhLBqyw2c5Lc9bRPlwqKGeuJ_TiNw-zmqZWjytslvc42PTCVJxEvJu5Vm8BQodoyOWUszNi-G2E_1s_G4-vHaF_ECpmU7YV8xBxILPHusyJB4M7Y"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                    View Case Study
+                                    <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="p-6 relative bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Enterprise</span>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">local_shipping</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">RouteMaster Logistics</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">.NET Core</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Azure</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Angular</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 py-20">
+<div class="relative overflow-hidden rounded-[2rem] bg-slate-900 text-white p-12 lg:p-20 text-center border border-slate-800">
+<div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-96 h-96 bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="relative z-10 flex flex-col items-center">
+<h2 class="text-3xl lg:text-5xl font-black mb-6">Have a project in mind?</h2>
+<p class="text-slate-400 text-lg mb-10 max-w-xl mx-auto">
+                        Let's collaborate to build something extraordinary. Our team is ready to bring your vision to life.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+<button class="bg-primary hover:bg-primary/90 text-white px-10 py-5 rounded-2xl text-lg font-bold transition-all shadow-xl shadow-primary/20">
+                            Start a Project
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-12">
+
+<div class="max-w-[1200px] mx-auto px-4 sm:px-6 grid md:grid-cols-4 gap-12">
+<div class="col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="bg-[#] text-white p-2 rounded-lg">
+<img alt="my image" class="w-6 h-6 object-contain" src="images/logo.png"/>
+</div>
+<h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+</div>
+<p class="text-slate-600 dark:text-slate-400 max-w-sm mb-6">
+                Professional software development and design agency focused on high-performance solutions for the modern world.
+            </p>
+<div class="flex gap-4">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+<a href="https://instagram.com/flooqtech" target="_blank" class="text-slate-400 hover:text-primary">
+  <i class="fa-brands fa-instagram"></i>
+</a>
+
+<a href="https://facebook.com/flooqtech" target="_blank" class="text-slate-400 hover:text-primary">
+  <i class="fa-brands fa-facebook"></i>
+</a>
+
+<a href="https://linkedin.com/company/flooqtech" target="_blank" class="text-slate-400 hover:text-primary">
+  <i class="fa-brands fa-linkedin"></i>
+</a>
+
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Quick Links</h4>
+<ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm">
+<li><a class="hover:text-primary" href="#">Our Services</a></li>
+<li><a class="hover:text-primary" href="#">Case Studies</a></li>
+<li><a class="hover:text-primary" href="#">About Us</a></li>
+<li><a class="hover:text-primary" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Contact</h4>
+<ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm">
+<li class="flex items-center gap-2">
+  <span class="material-symbols-outlined text-primary text-[18px]">mail</span>
+  <a
+    href="mailto:flooqtech@gmail.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="hover:underline"
+  >
+    flooqtech@gmail.com
+  </a>
+</li>
+
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+                    Flooq City, Tech Hub
+                </li>
+</ul>
+</div>
+</div>
+</footer>
+
+</body></html>

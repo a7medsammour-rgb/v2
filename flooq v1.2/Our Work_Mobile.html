@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Flooq Tech | Mobile Applications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+        }
+        .glass-card {
+            @apply bg-white/10 dark:bg-slate-900/40 backdrop-blur-xl border border-white/20 dark:border-slate-800/50;
+            box-shadow: 0 0 20px -5px rgba(19, 91, 236, 0.1);
+        }
+        .glow-border {
+            position: relative;
+            z-index: 0;
+        }
+        .glow-border::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            background: linear-gradient(45deg, #135bec, transparent, #135bec);
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            filter: blur(10px);
+        }
+        .glow-border::after {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background: linear-gradient(45deg, rgba(19, 91, 236, 0.5), transparent, rgba(19, 91, 236, 0.5));
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .glow-border:hover::before,
+        .glow-border:hover::after {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white transition-colors duration-300 overflow-x-hidden min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary text-white p-2 rounded-lg">
+<svg class="size-6" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Process</a>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all shadow-lg shadow-primary/20">
+                    Contact Us
+                </button>
+</nav>
+</div>
+</header>
+<main class="flex-grow">
+<section class="max-w-[1200px] mx-auto px-6 pt-20 pb-16 text-center">
+<span class="text-primary font-bold uppercase tracking-widest text-xs mb-4 block">Specialized Solutions</span>
+<h1 class="text-4xl lg:text-6xl font-black text-slate-900 dark:text-white mb-6">
+                Mobile Applications
+            </h1>
+<p class="text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                Developing <span class="text-primary font-bold italic">Intuitive &amp; Scalable</span> mobile experiences that redefine user engagement on every screen.
+            </p>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 pb-24">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<article class="group relative rounded-3xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border overflow-hidden">
+<div class="relative overflow-hidden aspect-[9/16] max-h-[500px] bg-slate-200 dark:bg-slate-950">
+<img alt="FinTech Wallet Pro Mockup" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI2rPQXeo0qsL-RimNtMYIvCtKxtA24DxX6mLv-WsUNzr71Cd0wRh5ARLHz6iWtnJmINMNmbT3_7Ccm9iiVEnCsxNO5esBeBr3ckKi_BDW8hEjx-pRITvQSILmuRoHj1amLA0nEPdJcV9--mkqpAOJC9CDKrOIosFewL5Me1ej6XCzLu_fw7Wu3xPvaJgAU4VukeMUz1p5P1cfQ2mrwpDZjTW4zXvmzIzkFBu_31hniKAYjHWY8i6vycMWBTok_95RwhdqCbqLUZY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-3.5 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                View Case Study
+                                <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="p-8 relative bg-slate-50 dark:bg-slate-900">
+<div class="flex items-center justify-between mb-4">
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-widest rounded-full border border-primary/20">iOS</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-widest rounded-full border border-primary/20">Android</span>
+</div>
+<span class="material-symbols-outlined text-slate-400">payments</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">FinTech Wallet Pro</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Flutter</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Firebase</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">GraphQL</span>
+</div>
+</div>
+</article>
+<article class="group relative rounded-3xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border overflow-hidden">
+<div class="relative overflow-hidden aspect-[9/16] max-h-[500px] bg-slate-200 dark:bg-slate-950">
+<img alt="Fitness Tracker Mockup" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAshEF4yhpHmEKWknyNaMw7NVAtG7w62W9pLa0WvKeUXpbInBTGqUQCc_jqWFivzoFl5Sf56UH8KMnWK2m31d0lN5Bth_nQ0lBCwzlKYKeR45yowPm2rPnDqL38FNwLt_8TUHBEVmpZBwx8cSxH5SxrRB64HIBJT6ilnHRKGwAUa9juNRaEgdeosDG4ftcPxXdaoMb8b2UqSrcVzmQMbot8MmStxRUUBQknPsrocT5jDYtROU7I-bf0e9z8OV95Q4RtuhVyXQxbBaI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-3.5 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                View Case Study
+                                <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="p-8 relative bg-slate-50 dark:bg-slate-900">
+<div class="flex items-center justify-between mb-4">
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-widest rounded-full border border-primary/20">WatchOS</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-widest rounded-full border border-primary/20">iOS</span>
+</div>
+<span class="material-symbols-outlined text-slate-400">fitness_center</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">Fitness Tracker</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Swift</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">HealthKit</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">CoreMotion</span>
+</div>
+</div>
+</article>
+<article class="group relative rounded-3xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 glow-border overflow-hidden">
+<div class="relative overflow-hidden aspect-[9/16] max-h-[500px] bg-slate-200 dark:bg-slate-950">
+<img alt="Food Delivery App Mockup" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-iiQUX1kN0gAs46p3Phz4_nCDXIewKRWN6Uv44XzXIoE8ztpVpwo1J5kmLuG3u5rEuSMyHpRmrTxLtik6waNaZpy4Ji1BflorJUIdBGnWUwEcU370F90n0dUaH6uL_MW_kkmLo98zxVA5NNpV3xjG9ul1no9p5bZIzijRHhQnZqsvuvXWlcODYJNfRZUHLmTLqF2H8VtGuG3BfTKgRXW0t1wG4CQUqAfrKu7EjASo-WeZDV84DcCbFvE6c6asuCYs2e8oE_P9H58"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-950/40 backdrop-blur-sm">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-3.5 rounded-full text-sm font-bold flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl shadow-primary/30">
+                                View Case Study
+                                <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="p-8 relative bg-slate-50 dark:bg-slate-900">
+<div class="flex items-center justify-between mb-4">
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-widest rounded-full border border-primary/20">Android</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-widest rounded-full border border-primary/20">Huawei</span>
+</div>
+<span class="material-symbols-outlined text-slate-400">restaurant</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4 group-hover:text-primary transition-colors">Food Delivery App</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Kotlin</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Google Maps</span>
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs rounded-md font-medium">Redux</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 py-20">
+<div class="relative overflow-hidden rounded-[2.5rem] bg-slate-900 text-white p-12 lg:p-24 text-center border border-slate-800">
+<div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-[500px] h-[500px] bg-primary/10 blur-[150px] rounded-full"></div>
+<div class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-primary/10 blur-[150px] rounded-full"></div>
+<div class="relative z-10 flex flex-col items-center">
+<h2 class="text-4xl lg:text-6xl font-black mb-8">Have a project in mind?</h2>
+<p class="text-slate-400 text-xl mb-12 max-w-2xl mx-auto leading-relaxed">
+                        Whether you're looking for a Native iOS build or a Cross-platform Flutter application, our mobile experts are ready to turn your concept into reality.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-6 w-full sm:w-auto">
+<button class="bg-primary hover:bg-primary/90 text-white px-12 py-6 rounded-2xl text-xl font-bold transition-all shadow-2xl shadow-primary/30 active:scale-95">
+                            Start a Project
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-16">
+<div class="max-w-[1200px] mx-auto px-6 grid md:grid-cols-4 gap-16">
+<div class="col-span-2">
+<div class="flex items-center gap-3 mb-8">
+<div class="bg-primary text-white p-1.5 rounded-md">
+<svg class="size-6" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+</div>
+<p class="text-slate-600 dark:text-slate-400 max-w-md mb-8 text-lg">
+                    A premier software development and design agency specializing in crafting high-performance mobile and web solutions.
+                </p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary transition-colors">language</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary transition-colors">public</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary transition-colors">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-8 text-lg">Platform Expertise</h4>
+<ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">iOS Development</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Android Development</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Flutter Cross-Platform</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">React Native</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-8 text-lg">Contact</h4>
+<ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">mail</span>
+                        hello@gazatech.com
+                    </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">location_on</span>
+                        Gaza City, Tech Hub
+                    </li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-6 mt-16 pt-8 border-t border-slate-200 dark:border-slate-800 text-center text-xs text-slate-500 uppercase tracking-widest font-medium">
+            © 2024 Flooq Tech. All rights reserved. Engineering excellence globally.
+        </div>
+</footer>
+
+</body></html>
